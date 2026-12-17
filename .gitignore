@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables & Secrets
+.env
+
+# Data & Databases (حجیم هستند و نباید وارد گیت شوند)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.db
+*.duckdb
+*.sqlite
+*.csv
+*.parquet
+
+# MLflow local artifacts
+mlruns/
+mlartifacts/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
